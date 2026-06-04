@@ -1,0 +1,139 @@
+/* Estilo geral do corpo da página */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+    margin: 0;
+
+    padding: 20px;
+
+    background-color: lightgray;
+
+}
+
+/* Cabeçalho principal */
+
+header {
+
+    background: midnightblue;
+
+    color: white;
+
+    padding: 20px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+}
+
+/* Secções do site */
+
+section {
+
+    background: white;
+
+    padding: 20px;
+
+    margin-top: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+
+}
+
+/* Botão da modal */
+
+.btn-equipa {
+
+    background:darkblue;
+
+    color: white;
+
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+/* Estrutura da modal */
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    z-index: 1;
+
+    left: 0;
+
+    top: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.5);
+
+}
+
+/* Conteúdo da modal */
+
+.modal-content {
+
+    background-color: white;
+
+    margin: 15% auto;
+
+    padding: 20px;
+
+    width: 50%;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+}
+
+/* Botão de fechar */
+
+#fecharModal {
+
+    float: right;
+
+    cursor: pointer;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+}
+
+/* Rodapé */
+
+footer {
+
+    background: midnightblue;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+    border-radius: 10px;
+
+}

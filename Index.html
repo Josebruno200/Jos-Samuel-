@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Trabalho Individual - José Samuel Mandele Jacunana</title>
+
+    <!-- Ligação ao ficheiro CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- MathJax para fórmulas matemáticas -->
+
+    <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"> </script>
+
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal do site -->
+
+    <header>
+
+        <h1>O Meu Projecto de HTML</h1>
+
+        <p>
+            Disciplina: Computadores no Ensino
+        </p>
+
+    </header>
+
+    <!-- Secção sobre o trabalho -->
+
+    <section>
+
+        <h2>Sobre o Trabalho</h2>
+
+        <p>
+            Este site foi desenvolvido para demonstrar
+            competências em estruturação HTML,
+            estilização com CSS e hospedagem
+            via GitHub Pages. <br> Durante o desenvolvimento deste projecto,
+            aprendi melhor como funcionam os websites
+            e percebi que o desenvolvimento web
+            não é tão complicado quanto parecia.
+        </p>
+
+    </section>
+
+    <!-- Secção sobre mim -->
+
+    <section>
+
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Meu nome é José Samuel e sou estudante universitário.
+        </p>
+
+        <p>
+            Gosto bastante de jogar basket,
+            treinar todas as manhãs e aprender novas tecnologias.
+        </p>
+
+        <p>
+            Estou gostando de aprender HTML e desenvolvimento web,
+            porque antes os websites pareciam muito difíceis,
+            mas agora começo a entender melhor como tudo funciona.
+        </p>
+
+    </section>
+
+    <!-- Exemplo de fórmula matemática em LaTeX -->
+
+    <section>
+
+        <h2>Área Científica (Exemplo de LaTeX)</h2>
+
+        <p>
+            Abaixo temos a fórmula de Bhaskara:
+        </p>
+
+    <p> $$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$ </p>
+
+    </section>
+
+    <!-- Secção da Modal -->
+
+    <section style="text-align: center;">
+
+        <h2>Informações da Equipa</h2>
+
+        <!-- Botão para abrir a modal -->
+
+        <button id="btnEquipa"
+        class="btn-equipa">
+
+            Ver dados
+
+        </button>
+
+    </section>
+
+    <!-- Estrutura da janela modal -->
+
+    <div id="modalEquipa"
+    class="modal">
+
+        <div class="modal-content">
+
+            <!-- Botão para fechar a modal -->
+
+            <span id="fecharModal">
+
+                &times;
+
+            </span>
+
+            <h2>Meus Dados</h2>
+
+            <p>
+                <strong> Nome </strong>: José Samuel Mandele Jacunana
+            </p>
+
+            <p>
+                <strong> Curso </strong>: Ensino da Matemática
+            </p>
+
+            <p>
+                <strong> Ano </strong>: 4º Ano
+            </p>
+
+
+        </div>
+
+    </div>
+
+    <!-- Ligação ao ficheiro JavaScript -->
+
+    <script>
+
+        const modal =
+        document.getElementById("modalEquipa");
+
+        const botao =
+        document.getElementById("btnEquipa");
+
+        const fechar =
+        document.getElementById("fecharModal");
+
+        botao.onclick = function() {
+
+            modal.style.display = "block";
+
+        }
+
+        fechar.onclick = function() {
+
+            modal.style.display = "none";
+
+        }
+
+    </script>
+
+    <!-- Rodapé do site -->
+
+<footer>
+
+    <p>
+        Trabalho Prático Individual - 2026 <br> E-mail: <a href= “Jacunana13@gmail.com”> Jacunana13@gmail.com </a> <br> Novo número: <a href= “927659568”> 927659568 </a>  
+        </p>
+
+</footer>
+
+</body>
+
+</html>
